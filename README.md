@@ -10,7 +10,7 @@ A REAPER meter panel for live multitrack recording and playback. It shows input 
 
 ## Install on a clean system
 
-1. Download the `.ReaperPkg` asset from the [latest release](https://github.com/Jurgerius/FOH-Live-Meters/releases/latest). In Safari, if the download opens automatically, turn off **Safari → Settings → General → Open “safe” files after downloading** and download the asset again.
+1. Follow the `.reaperpkg` download link in the [latest release](https://github.com/Jurgerius/FOH-Live-Meters/releases/latest). In Safari, if the download opens automatically, turn off **Safari → Settings → General → Open “safe” files after downloading** and download the file again.
 2. Open REAPER and choose **Actions → Show action list**. Search for **Install Package**, run the action, and select the downloaded `.ReaperPkg` file. Keep the package intact. If the browser extracted it automatically, download the original file again.
 3. Restart REAPER so it loads the bundled extension.
 4. Open the **Action List** and run **Script: FOH_Live_Meters_Native.lua**. Select your audio interface in **Preferences → Audio → Device** and assign hardware inputs to the tracks you want to monitor.
@@ -33,4 +33,4 @@ A REAPER meter panel for live multitrack recording and playback. It shows input 
 
 ## Repository contents
 
-The [Scripts](Scripts) directory contains the Lua panel and its settings action. The release asset includes these scripts and the compiled macOS ARM64 extension.
+The [Scripts](Scripts) directory contains the Lua panel and its settings action. The [installer](releases) includes both scripts and the compiled macOS ARM64 extension.
